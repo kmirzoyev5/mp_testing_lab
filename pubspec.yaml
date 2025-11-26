@@ -1,0 +1,25 @@
+name: testing
+description: Flutter Testing & Debugging Lab
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  test: ^1.24.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.7
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
